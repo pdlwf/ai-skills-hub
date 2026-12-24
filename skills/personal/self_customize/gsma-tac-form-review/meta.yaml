@@ -1,0 +1,16 @@
+name: gsma-tac-form-review
+version: "1.0.0"
+description: "Review GSMA TAC Band Profile workbooks and recommend evidence-based TAC Request selections."
+tags:
+  - gsma
+  - tac
+  - certification
+  - excel
+  - data-quality
+compatible_tools:
+  - claude-code
+  - codex
+author: pdlwf
+updated: "2026-12-24"
+source:
+  type: local
