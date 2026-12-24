@@ -70,3 +70,9 @@ Changed files:
 - `skills/personal/self_customize/excel-date-understanding/references/update-log.md`
 - `skills/personal/self_customize/excel-date-understanding/references/workbook-findings.md`
 - `skills/personal/self_customize/excel-date-understanding/references/worked-examples.md`
+
+## 2026-12-24 08:25 UTC
+_
+
+Changed files:
+- `skills/personal/self_customize/gsma-tac-form-review/meta.yaml`
